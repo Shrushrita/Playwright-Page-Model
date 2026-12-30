@@ -91,7 +91,7 @@ playwright.config.ts             Main config used by `npm test`
 playwright.auth.setup.config.ts  Isolated config used only by `npm run auth:setup`
 global-setup.ts                  Guards against running tests with no cached session
 .env.example                     Template for required environment variables
-.env                              Your real values (gitignored, never commit this)
+.env                              Your project real values (gitignored, never commit this)
 ```
 
 ## Prerequisites
