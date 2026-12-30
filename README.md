@@ -1,6 +1,6 @@
 # Playwright Page Model Based Test Review
 
-Playwright automation for the our web portal (dev/test environments), built around the Page Object Model, config-driven environments/roles, and a stepwise HTML report with screenshots per step.
+Playwright automation for the our web portal (dev/test/prod environments), built around the Page Object Model, config-driven environments/roles, and a stepwise HTML report with screenshots per step.
 
 ## Table of contents
 
